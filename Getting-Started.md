@@ -17,7 +17,7 @@ with(FileOutputStream(filename)) {
 ```
 The result looks like:
 
-<img alt="strong"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png" style="max-width:300px" />
+![strong](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png)
 
 All common markup is supported, e.g. **emphasis**, **strikethrough**, **headings**, **links** etc, 
 see [Basic Markup](Basic-Markup) for more information on that.
@@ -28,7 +28,7 @@ Here is an example of alternating the rendering of strong to a Times Roman 17 fo
 ```
 "let's change the rendering of strong **to blue times roman with size 17** or whatever you want"
 ```
-<img alt="strong-custom"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png" style="max-width:700px" />
+![strong-custom](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png)
 
 See the chapter [Custom Rendering](Custom-Rendering) for more information on that. You will 
 find more detailed information in the dedicated chapters on
