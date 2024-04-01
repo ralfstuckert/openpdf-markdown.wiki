@@ -20,17 +20,18 @@ The result looks like:
 
 ![strong](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png)
 
-All common markup is supported, as e.g. emphasis:
+All common markup is supported, as e.g. 
+### Emphasis
 `"This is some test with _emphasis markup_"`
 
 ![emphasis](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/emphasis.png)
 
-You have strikethrough:
+### Strikethrough
 `"This is some text with ~~strikethrough markup~~"`
 
 ![strikethrough](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strikethrough.png)
 
-Of course headings
+### Headings
 ```
 # Header One
 
@@ -55,6 +56,8 @@ And for sure you can mix up markup, e.g. you can use strong in headings:
 
 ![strong-heading](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-heading.png)
 
+
+### Customization
 You may also customize the default rendering of the markup or even replace the renderer code at all.
 Here is an example of alternating the rendering of strong to a Times Roman 17 font in blue color:
 ```
@@ -62,4 +65,10 @@ Here is an example of alternating the rendering of strong to a Times Roman 17 fo
 ```
 ![strong-custom](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png)
 
-See the chapter [Custom Rendering](Custom-Rendering) for more information on that.
+See the chapter [Custom Rendering](Custom-Rendering) for more information on that. You will 
+find more detailed information in the dedicated chapters on 
+* 
+* [Images](Images)
+* [Lists](Lists)
+* [Tables](Tables)
+* [Horizontal Rulers and Page Breaks](HR-and-Page-Breaks)
