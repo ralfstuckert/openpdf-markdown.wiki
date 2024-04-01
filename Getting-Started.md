@@ -57,6 +57,8 @@ And for sure you can mix up markup, e.g. you can use strong in headings:
 
 You may also customize the default rendering of the markup or even replace the renderer code at all.
 Here is an example of alternating the rendering of strong to a Times Roman 17 font in blue color:
-
+```
+"let's change the rendering of strong **to blue times roman with size 17** or whatever you want"
+```
 ![strong-custom](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png)
 
