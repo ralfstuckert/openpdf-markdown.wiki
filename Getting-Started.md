@@ -62,3 +62,4 @@ Here is an example of alternating the rendering of strong to a Times Roman 17 fo
 ```
 ![strong-custom](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png)
 
+See the chapter [Custom Rendering](Custom-Rendering) for more information on that.
