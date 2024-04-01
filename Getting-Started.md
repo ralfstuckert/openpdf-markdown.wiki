@@ -20,16 +20,26 @@ The result looks like:
 
 ![strong](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png)
 
+You can find more examples on strong in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/StrongProviderTest.kt) 
+and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/strong.pdf).
+
 All common markup is supported, as e.g. 
+
 ### Emphasis
 `"This is some test with _emphasis markup_"`
 
 ![emphasis](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/emphasis.png)
 
+You can find more examples on emphasis in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/EmphasisProviderTest.kt)
+and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/emphasis.pdf).
+
 ### Strikethrough
 `"This is some text with ~~strikethrough markup~~"`
 
 ![strikethrough](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strikethrough.png)
+
+You can find more examples on strikethrough in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/StrikethroughProviderTest.kt)
+and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/strikethrough.pdf).
 
 ### Headings
 ```
@@ -48,6 +58,8 @@ All common markup is supported, as e.g.
 
 ![header](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/header.png)
 
+You can find more examples on header in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/HeaderProviderTest.kt)
+and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/header.pdf).
 
 And for sure you can mix up markup, e.g. you can use strong in headings:
 ```
@@ -66,8 +78,8 @@ Here is an example of alternating the rendering of strong to a Times Roman 17 fo
 ![strong-custom](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png)
 
 See the chapter [Custom Rendering](Custom-Rendering) for more information on that. You will 
-find more detailed information in the dedicated chapters on 
-* 
+find more detailed information in the dedicated chapters on
+
 * [Images](Images)
 * [Lists](Lists)
 * [Tables](Tables)
