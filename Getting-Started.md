@@ -19,6 +19,7 @@ The result looks like:
 
 <img alt="strong"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png" width="350" />
 
+
 All common markup is supported, e.g. **emphasis**, **strikethrough**, **headings**, **links** etc, 
 see [Basic Markup](Basic-Markup) for more information on that.
 
