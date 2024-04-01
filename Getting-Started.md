@@ -1,4 +1,3 @@
-# Getting Started
 Let's start right away by creating a PDF with some simple markup. We create an 
 `OpenPdfMarkdownGenerator` instance with default parameters (we will discuss options later on)
 and call the `create()` function with our markup as parameter. The return value is an OpenPDF 
@@ -23,7 +22,7 @@ The result looks like:
 All common markup is supported, e.g. **emphasis**, **strikethrough**, **headings**, **links** etc, 
 see [Basic Markup](Basic-Markup) for more information on that.
 
-### Customization
+## Customization
 You may also customize the default rendering of the markup or even replace the renderer code at all.
 Here is an example of alternating the rendering of strong to a Times Roman 17 font in blue color:
 ```

@@ -1,6 +1,5 @@
-# Basic Markup
 
-### Strong
+## Strong
 `"This is some text with **strong markup**"`
 
 The result looks like:
@@ -26,7 +25,7 @@ and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/ma
 
 All common markup is supported, as e.g.
 
-### Emphasis
+## Emphasis
 `"This is some test with _emphasis markup_"`
 
 ![emphasis](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/emphasis.png)
@@ -34,7 +33,7 @@ All common markup is supported, as e.g.
 You can find more examples on emphasis in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/EmphasisProviderTest.kt)
 and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/emphasis.pdf).
 
-### Strikethrough
+## Strikethrough
 `"This is some text with ~~strikethrough markup~~"`
 
 ![strikethrough](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strikethrough.png)
@@ -42,7 +41,7 @@ and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/ma
 You can find more examples on strikethrough in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/StrikethroughProviderTest.kt)
 and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/strikethrough.pdf).
 
-### Headings
+## Headings
 ```
 # Header One
 
@@ -62,7 +61,7 @@ and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/ma
 You can find more examples on header in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/HeaderProviderTest.kt)
 and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/header.pdf).
 
-### Links
+## Links
 ```
 There is [a link](https://github.com/ralfstuckert/openpdf-markdown) in the text
 ```
@@ -78,7 +77,7 @@ You can [use **markup** in links <img url="https://avatars.githubusercontent.com
 
 ![link-markup](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/link-markup.png)
 
-### Customization
+## Customization
 You may also customize the default rendering of the markup or even replace the renderer code at all.
 Here is an example of alternating the rendering of strong to a Times Roman 17 font in blue color:
 ```
