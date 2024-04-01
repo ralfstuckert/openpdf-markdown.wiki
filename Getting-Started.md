@@ -5,7 +5,7 @@ and call the `create()` function with our markup as parameter. The return value 
 `Element` which we use to create a PDF and write it out as a file:
 
 ```kotlin
-val markup = "This is some **strong text**"
+val markup = "This is some text with **strong markup**"
 val element = OpenPdfMarkdownGenerator().generate(markup)
 
 with(FileOutputStream(filename)) {
@@ -16,5 +16,47 @@ with(FileOutputStream(filename)) {
     document.close()
 }
 ```
+The result looks like:
 
 ![strong](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png)
+
+All common markup is supported, as e.g. emphasis:
+`"This is some test with _emphasis markup_"`
+
+![emphasis](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/emphasis.png)
+
+You have strikethrough:
+`"This is some text with ~~strikethrough markup~~"`
+
+![strikethrough](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strikethrough.png)
+
+Of course headings
+```
+# Header One
+
+## Header Two
+
+### Header Three
+
+#### Header Four
+
+##### Header Five
+
+###### Header Six
+```
+
+![header](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/header.png)
+
+
+And for sure you can mix up markup, e.g. you can use strong in headings:
+```
+# heading with **strong markup**
+```
+
+![strong-heading](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-heading.png)
+
+You may also customize the default rendering of the markup or even replace the renderer code at all.
+Here is an example of alternating the rendering of strong to a Times Roman 17 font in blue color:
+
+![strong-custom](https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png)
+
