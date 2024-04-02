@@ -1,5 +1,5 @@
-The common table markup is supported, as well as customizing the table rendering, see the following examples.
-You can find the following examples on tables in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/TableProviderTest.kt)
+The common table markdown is supported, as well as customizing the table rendering, see the following examples.
+You can find the following examples on tables in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/TableMarkdownRendererTest.kt)
 and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/table.pdf).
 
 ## Basic Tables
@@ -19,7 +19,7 @@ extra features like changing the width of the table resp. the columns. In order 
 you may specify the widht percentage, as e.g. in the following example to `80%`. Also you may use weighted
 columns in order to alter the column width. Since it is a non-standard behavior you have to enable it.
 ```
- elementProviderRegistry = ElementProviderRegistry(defaultRenderContext).apply {
+ elementMarkdownRendererRegistry = ElementMarkdownRendererRegistry(defaultRenderContext).apply {
     registerRenderContextFunction(TABLE_RENDER_CONTEXT_KEY, true) {
        derive {
            this[PdfRenderContextKeys.WIDTH_PERCENTAGE] = 80f
@@ -38,7 +38,7 @@ A table with 80% width and weighted columns
 
 <img alt="table-80"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-80.png" width="650" />
 
-The key to weighted columns is the following line in the markup:
+The key to weighted columns is the following line in the markdown:
 
 `|---|----------|-----|`
 
@@ -49,7 +49,7 @@ As already mentioned, [Customization](Customization) allows you to alter table r
 the size and color of the border:
 
 ```
-elementProviderRegistry = ElementProviderRegistry(defaultRenderContext).apply {
+elementMarkdownRendererRegistry = ElementMarkdownRendererRegistry(defaultRenderContext).apply {
    registerRenderContextFunction(TABLE_RENDER_CONTEXT_KEY, true) {
       derive {
           this[PdfRenderContextKeys.BORDER_COLOR] = Color.blue
@@ -80,7 +80,7 @@ Or even no border at all by setting the border width to zero:
 Another extra feature on tables is using colspan. Since it is a non-standard behavior you have to enable it.
 
 ```
-elementProviderRegistry = ElementProviderRegistry(defaultRenderContext).apply {
+elementMarkdownRendererRegistry = ElementMarkdownRendererRegistry(defaultRenderContext).apply {
    registerRenderContextFunction(TABLE_RENDER_CONTEXT_KEY, true) {
       derive {
          this[PdfRenderContextKeys.COLSPAN_ENABLED] = true

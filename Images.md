@@ -1,5 +1,5 @@
 
-In order to render an image you can use the regular markup. You can find the following examples on images in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/ImageProviderTest.kt)
+In order to render an image you can use the regular markdown. You can find the following examples on images in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/ImageMarkdownRendererTest.kt)
 and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/image.pdf).
 
 
@@ -9,7 +9,7 @@ The result looks like:
 
 ![some text](https://avatars.githubusercontent.com/u/23091459?s=200&v=4)
 
-The problem with image markup is, that it - currently - does not support image sizing by standard. That's
+The problem with image markdown is, that it - currently - does not support image sizing by standard. That's
 why the usual way to get around this restriction is using HTML:
 
 ## HTML &lt;img&gt; Tag
@@ -27,7 +27,7 @@ or both in order to change the aspect ratio:
 <img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="500" height="100" />
 
 
-As with most other markup you may embed it anywhere:
+As with most other markdown you may embed it anywhere:
 
 `you can embed an image <img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="20" /> in your text`
 
