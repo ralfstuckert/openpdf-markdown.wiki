@@ -1,13 +1,14 @@
 
 ## Strong
-`"This is some text with **strong markdown**"`
+`This is some text with **strong markdown**`
 
 The result looks like:
 
 <img alt="strong"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png" width="350" />
 
 As usual, you can use either double astrisk or double underscore.
-```markdown __over
+```
+markdown __over
 linebreaks__ works.
 ```
 
@@ -26,7 +27,7 @@ and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/ma
 All common markdown is supported, as e.g.
 
 ## Emphasis
-`"This is some test with _emphasis markdown_"`
+`This is some test with _emphasis markdown_`
 
 <img alt="emphasis"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/emphasis.png" width="370" />
 
@@ -34,7 +35,7 @@ You can find more examples on emphasis in the [Test-Class](https://github.com/ra
 and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/emphasis.pdf).
 
 ## Strikethrough
-`"This is some text with ~~strikethrough markdown~~"`
+`This is some text with ~~strikethrough markdown~~`
 
 <img alt="strikethrough"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strikethrough.png" width="380" />
 
@@ -81,7 +82,7 @@ You can [use **markdown** in links <img url="https://avatars.githubusercontent.c
 You may also customize the default rendering of the markdown or even replace the renderer code at all.
 Here is an example of alternating the rendering of strong to a Times Roman 17 font in blue color:
 ```
-"let's change the rendering of strong **to blue times roman with size 17** or whatever you want"
+let's change the rendering of strong **to blue times roman with size 17** or whatever you want
 ```
 <img alt="strong-custom"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png" width="800" />
 
