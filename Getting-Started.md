@@ -21,7 +21,13 @@ The result looks like:
 
 
 All common markdown is supported, e.g. **emphasis**, **strikethrough**, **headings**, **links** etc, 
-see [Basic Markdown](Basic-Markdown) for more information on that.
+see [Basic Markdown](Basic-Markdown) for more information on that. There are also dedicated chapters on
+
+* [Images](Images)
+* [Lists](Lists)
+* [Tables](Tables)
+* [Horizontal Rulers and Page Breaks](HR-and-Page-Breaks)
+
 
 ## Customization
 You may also customize the default rendering of the markdown or even replace the renderer code at all.
@@ -31,10 +37,4 @@ Here is an example of alternating the rendering of strong to a Times Roman 17 fo
 ```
 <img alt="strong-custom"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-custom.png" width="800px" />
 
-See the chapter [Custom Rendering](Custom-Rendering) for more information on that. You will 
-find more detailed information in the dedicated chapters on
-
-* [Images](Images)
-* [Lists](Lists)
-* [Tables](Tables)
-* [Horizontal Rulers and Page Breaks](HR-and-Page-Breaks)
+See the chapter [Custom Rendering](Custom-Rendering) for more information on that. 
