@@ -71,8 +71,8 @@ you can configure horizontal ruler as a page break
 ---
 Here comes a new page...
 ```
-<img alt="hr-page-break-I"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-page-break-I.png" width="800" />
+<img alt="hr-page-break-I"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-page-break-I.png" width="500" />
 
 ...
 
-<img alt="hr-page-break-II"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-page-break-II.png" width="800" />
+<img alt="hr-page-break-II"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-page-break-II.png" width="500" />
