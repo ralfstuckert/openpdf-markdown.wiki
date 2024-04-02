@@ -1,4 +1,7 @@
-In order to render an image you can use the regular markup:
+
+In order to render an image you can use the regular markup. You can find the following examples on images in the [Test-Class](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/ImageProviderTest.kt)
+and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/image.pdf).
+
 
 `![some text](https://avatars.githubusercontent.com/u/23091459?s=200&v=4)`
 
