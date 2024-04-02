@@ -21,7 +21,10 @@ The result looks like:
 
 
 All common markdown is supported, e.g. **emphasis**, **strikethrough**, **headings**, **links** etc, 
-see [Basic Markdown](Basic-Markdown) for more information on that. There are also dedicated chapters on
+see 
+* [Basic Markdown](Basic-Markdown)
+
+for more information on those. There are also dedicated chapters on
 
 * [Images](Images)
 * [Lists](Lists)
