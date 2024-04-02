@@ -98,4 +98,6 @@ A table using colspan
 <img alt="table-colspan"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-colspan.png" width="800" />
 
 You advice the renderer to use colspan by providing consecutive separators after the cell you want to give more space:
-`| Hello there, what's going on | The quick....the lazy dog ||| yeehaw | `
+```
+| Hello there, what's going on | The quick....the lazy dog ||| yeehaw | 
+```
