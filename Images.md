@@ -1,0 +1,31 @@
+In order to render an image you can use the regular markup:
+
+`![some text](https://avatars.githubusercontent.com/u/23091459?s=200&v=4)`
+
+The result looks like:
+
+![some text](https://avatars.githubusercontent.com/u/23091459?s=200&v=4)
+
+The problem with image markup is, that it - currently - does not support image sizing by standard. That's
+why the usual way to get around this restriction is using HTML:
+
+## HTML &lt;img&gt; Tag
+The &lt;img&gt; tag is the only HTML tag currently supported, in order to support image scaling, which
+is a featured heavily needed. You may specify width or height in order to scale the image:
+
+`<img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="100" />`
+
+<img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="100" />
+
+or both in order to change the aspect ratio:
+
+`<img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="500" height="100" />`
+
+<img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="500" height="100" />
+
+
+As with most other markup you may embed it anywhere:
+
+`you can embed an image <img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="20" /> in your text`
+
+you can embed an image <img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="20" /> in your text
