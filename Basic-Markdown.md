@@ -4,7 +4,7 @@
 
 The result looks like:
 
-<img alt="strong"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png" width="350" /></kbd>
+<kbd><img alt="strong"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong.png" width="350" /></kbd>
 
 As usual, you can use either double astrisk or double underscore.
 ```
@@ -12,7 +12,7 @@ markdown __over
 linebreaks__ works.
 ```
 
-<img alt="strong-linebreak"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-linebreak.png" width="190" /></kbd>
+<kbd><img alt="strong-linebreak"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/strong-linebreak.png" width="190" /></kbd>
 
 And for sure you can mix up markdown, e.g. you can use strong in headings:
 ```
