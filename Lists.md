@@ -13,7 +13,7 @@ An ordered list
     1. sub third
 ```
 
-<img alt="list-ordered"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/list-ordered.png" width="170" />
+<kbd><Img alt="list-ordered"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/list-ordered.png" width="170" /></kbd>
 
 ## Unordered Lists
 
@@ -35,7 +35,7 @@ A mixed list
     1. sub second
     1. sub third
 ```
-<img alt="list-mixed"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/list-mixed.png" width="170" />
+<kbd><Img alt="list-mixed"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/list-mixed.png" width="170" /></kbd>
 
 ## Markdown in Lists
 As expected you can use markdown in lists
@@ -47,7 +47,7 @@ A list with markdown
     1. [sub second](https://github.com/ralfstuckert/openpdf-markdown)
     1. sub third
 ```
-<img alt="list-markdown"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/list-markdown.png" width="170" />
+<kbd><Img alt="list-markdown"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/list-markdown.png" width="170" /></kbd>
 
 ## Custom List Symbols
 You may easily customize list symbols by providing a `ListIndexIteratorFactory`, see [Customization](Customization)
@@ -74,4 +74,4 @@ let's change the rendering of a an ordered list to roman letters
     1. sub second
     1. sub third
 ```
-<img alt="list-custom"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/list-custom.png" width="500" />
+<kbd><Img alt="list-custom"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/list-custom.png" width="500" /></kbd>

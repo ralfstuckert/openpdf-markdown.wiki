@@ -11,7 +11,7 @@ A simple table
 | | hihi | |
 ```
 
-<img alt="table-simple"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-simple.png" width="800" />
+<kbd><Img alt="table-simple"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-simple.png" width="800" /></kbd>
 
 ## Customizing Table and Column Width
 [Customization](Customization) allows you to alter table rendering in many ways. Also there are some
@@ -36,7 +36,7 @@ A table with 80% width and weighted columns
 | | hihi | |
 ```
 
-<img alt="table-80"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-80.png" width="650" />
+<kbd><Img alt="table-80"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-80.png" width="650" /></kbd>
 
 The key to weighted columns is the following line in the markdown:
 
@@ -65,7 +65,7 @@ A table with a custom border
 | Hello there, what's going on | Beat's me | The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog |
 | | hihi | |
 ```
-<img alt="table-custom-border"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-custom-border.png" width="800" />
+<kbd><Img alt="table-custom-border"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-custom-border.png" width="800" /></kbd>
 
 Or even no border at all by setting the border width to zero:
 ```
@@ -74,7 +74,7 @@ Or even no border at all by setting the border width to zero:
 | Hello there, what's going on | Beat's me | The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog |
 | | hihi | |
 ```
-<img alt="table-no-border"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-no-border.png" width="800" />
+<kbd><Img alt="table-no-border"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-no-border.png" width="800" /></kbd>
 
 ## Colspan
 Another extra feature on tables is using colspan. Since it is a non-standard behavior you have to enable it.
@@ -95,7 +95,7 @@ A table using colspan
 | one | two | three | four | five |
 | Hello there, what's going on | The quick brown fox jumps over the lazy dog. The quick brown fox jumps over the lazy dog ||| yeehaw |             
 ```
-<img alt="table-colspan"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-colspan.png" width="800" />
+<kbd><Img alt="table-colspan"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/table-colspan.png" width="800" /></kbd>
 
 You advice the renderer to use colspan by providing consecutive separators after the cell you want to give more space:
 ```

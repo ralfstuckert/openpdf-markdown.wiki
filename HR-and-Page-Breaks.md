@@ -8,7 +8,7 @@ A simple horizontal ruler
 ---
 ```
 
-<img alt="hr-simple"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-simple.png" width="800" />
+<kbd><Img alt="hr-simple"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-simple.png" width="800" /></kbd>
 
 ## Width and Alignment
 You can customize rendering of the ruler be setting a width percentage and specifiying
@@ -30,7 +30,7 @@ width of 80% right aligned
 ---
 ```
 
-<img alt="hr-80"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-80.png" width="800" />
+<kbd><Img alt="hr-80"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-80.png" width="800" /></kbd>
 
 ## Customizing Color and Thickness
 You may also customize other rendering options like the line color and thickness:
@@ -51,7 +51,7 @@ in blue with a thickness of 3
 ---
 ```
 
-<img alt="hr-blue"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-blue.png" width="800" />
+<kbd><Img alt="hr-blue"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-blue.png" width="800" /></kbd>
 
 ## Page Breaks
 A special feature is to use rulers to trigger page breaks. Since this is not a standard
@@ -71,8 +71,8 @@ you can configure horizontal ruler as a page break
 ---
 Here comes a new page...
 ```
-<img alt="hr-page-break-I"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-page-break-I.png" width="500" />
+<kbd><Img alt="hr-page-break-I"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-page-break-I.png" width="500" /></kbd>
 
 ...
 
-<img alt="hr-page-break-II"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-page-break-II.png" width="500" />
+<kbd><Img alt="hr-page-break-II"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/hr-page-break-II.png" width="500" /></kbd>
