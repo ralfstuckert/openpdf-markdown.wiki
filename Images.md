@@ -9,6 +9,7 @@ The result looks like:
 
 ![some text](https://avatars.githubusercontent.com/u/23091459?s=200&v=4)
 
+
 The problem with image markdown is, that it - currently - does not support image sizing by standard. That's
 why the usual way to get around this restriction is using HTML:
 
@@ -18,17 +19,18 @@ is a featured heavily needed. You may specify width or height in order to scale 
 
 `<img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="100" />`
 
-<img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="100" />
+<img alt="image"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/image.png" width="100" />
 
 or both in order to change the aspect ratio:
 
 `<img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="500" height="100" />`
 
-<img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="500" height="100" />
+<img alt="image-scaled"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/image-scaled.png" width="500" />
 
 
 As with most other markdown you may embed it anywhere:
 
 `you can embed an image <img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="20" /> in your text`
 
-you can embed an image <img src="https://avatars.githubusercontent.com/u/23091459?s=200&v=4" width="20" /> in your text
+<kbd><img alt="image-inline"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/image-inline.png" width="250" /></kbd>
+
