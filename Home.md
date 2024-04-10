@@ -1,6 +1,6 @@
 # OpenPDF Markdown
-The aim of this project is to let you use simple markdown to created styled text in PDF
-TODO...
+This projects let you use simple markdown to created styled text in PDF.
+Given the following markup:
 
 ```
 # Tempor Invidunt
@@ -21,8 +21,11 @@ Lorem ipsum dolor sit amet, **consetetur sadipscing** elitr, sed diam _nonumy ei
 
 Advancus curum adep.
 ```
+...results in the following [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/example.pdf).
+You will find the code in [Example](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/Example.kt).
 
-<img alt="example"  src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/example.png" width="800px" />
+<img alt="example" src="https://raw.githubusercontent.com/wiki/ralfstuckert/openpdf-markdown/images/example.png" width="800px" />
 
-You can find more examples on strong in the [Example](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/kotlin/com/github/ralfstuckert/openpdf/markdown/Example.kt)
-and the resulting [PDF](https://github.com/ralfstuckert/openpdf-markdown/blob/main/src/test/resources/com/github/ralfstuckert/openpdf/markdown/example.pdf).
+Just head over to the [Getting Started](Getting-Started) page for examples,
+and information on to customize the default rendering of the markdown or even 
+replace the renderer code at all.
